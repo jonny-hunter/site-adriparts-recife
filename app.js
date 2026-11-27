@@ -1,18 +1,20 @@
 /**
  * ============================================================================
- * CONFIGURAÇÃO CENTRAL DA ADRIPARTS RECIFE
+ * CONFIGURAÇÃO CENTRAL DA ADRIPARTS - SANTA CRUZ DO CAPIBARIBE (PE)
  * Altere aqui o WhatsApp, endereço, link do Google Maps e IDs de tráfego pago.
  * ============================================================================
  */
 const ADRI_CONFIG = {
-  businessName: "AdriParts Recife",
-  whatsappNumber: "5581999999999", // Apenas números com DDI + DDD (Ex: 5581988887777)
-  displayPhone: "(81) 99999-9999",
-  address: "Av. Recife, 1250 - Imbiribeira, Recife - PE",
-  googleMapsUrl: "https://www.google.com/maps/search/?api=1&query=Recife+PE",
-  googleMapsEmbedUrl: "https://www.google.com/maps?q=Recife,+PE&output=embed",
+  businessName: "AdriParts",
+  whatsappNumber: "5581986512621", // Apenas números com DDI + DDD
+  displayPhone: "(81) 98651-2621",
+  address: "R. Ver. Rodolfo Francelino Aragão - Nova Santa Cruz, Santa Cruz do Capibaribe - PE, 55190-000",
+  googleMapsUrl:
+    "https://www.google.com/maps/search/?api=1&query=Adriparts+R.+Ver.+Rodolfo+Francelino+Arag%C3%A3o+-+Nova+Santa+Cruz,+Santa+Cruz+do+Capibaribe+-+PE,+55190-000",
+  googleMapsEmbedUrl:
+    "https://www.google.com/maps?q=R.+Ver.+Rodolfo+Francelino+Arag%C3%A3o,+Nova+Santa+Cruz,+Santa+Cruz+do+Capibaribe+-+PE,+55190-000&output=embed",
   defaultWhatsappMessage:
-    "Olá, AdriParts Recife! Vi o site e gostaria de solicitar um orçamento / agendar um horário para o meu carro.",
+    "Olá, AdriParts! Vi o site e gostaria de solicitar um orçamento / agendar um horário para o meu veículo.",
 };
 
 /**
