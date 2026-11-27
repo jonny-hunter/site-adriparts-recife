@@ -1,0 +1,17 @@
+{
+  "name": "AdriParts — Manutenção Automotiva em Santa Cruz do Capibaribe",
+  "short_name": "AdriParts",
+  "description": "Oficina mecânica em Santa Cruz do Capibaribe - PE para veículos nacionais e importados. Agendamento direto no WhatsApp.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0B0E14",
+  "theme_color": "#F59E0B",
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "assets/logo-adriparts.png",
+      "sizes": "1629x576",
+      "type": "image/png"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+# Robots.txt - AdriParts (Santa Cruz do Capibaribe - PE)
+# Permite indexacao completa no Google, Bing e mecanismos de busca por IA (GEO)
+
+User-agent: *
+Allow: /
+
+# Motores de busca tradicionais
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# Rastreadores de IA e buscadores generativos (ChatGPT, Perplexity, Gemini, Claude, Apple)
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+# Atualize a URL abaixo caso utilize dominio proprio (ex: https://adriparts.com.br/sitemap.xml)
+Sitemap: https://jonny-hunter.github.io/site-adriparts-recife/sitemap.xml
