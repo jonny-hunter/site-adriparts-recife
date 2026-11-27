@@ -189,8 +189,8 @@ textarea {
 
 .menu-toggle {
   display: none;
-  width: 42px;
-  height: 42px;
+  width: 44px;
+  height: 44px;
   border-radius: var(--radius-sm);
   border: 1px solid var(--border);
   background: var(--surface);
@@ -199,6 +199,7 @@ textarea {
   align-items: center;
   gap: 5px;
   cursor: pointer;
+  flex-shrink: 0;
 }
 
 .menu-toggle span {
@@ -233,12 +234,15 @@ textarea {
   align-items: center;
   justify-content: center;
   gap: 0.55rem;
+  padding: 0.85rem 1.3rem;
+  min-height: 46px;
   border-radius: var(--radius-sm);
   font-weight: 700;
   border: 1px solid transparent;
   cursor: pointer;
   transition: transform 0.16s ease, background-color 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
   text-align: center;
+  line-height: 1.25;
 }
 
 .btn:active {
@@ -515,6 +519,10 @@ textarea {
 }
 
 /* Common Sections */
+section[id] {
+  scroll-margin-top: 84px;
+}
+
 .section {
   padding: 4.75rem 0;
 }
@@ -630,19 +638,27 @@ textarea {
 }
 
 .service-card__cta {
-  align-self: flex-start;
-  background: none;
-  border: none;
-  padding: 0;
-  color: var(--accent);
+  align-self: stretch;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0.65rem 1rem;
+  border-radius: var(--radius-sm);
+  background: var(--accent-soft);
+  border: 1px solid var(--border-strong);
+  color: var(--accent-hover);
   font-weight: 700;
   font-size: 0.92rem;
   cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.16s ease;
 }
 
 .service-card__cta:hover {
-  color: var(--accent-hover);
-  text-decoration: underline;
+  background: rgba(245, 158, 11, 0.24);
+  border-color: var(--accent);
+  color: #ffffff;
+  transform: translateY(-1px);
 }
 
 /* Trust Split */
@@ -1275,7 +1291,14 @@ textarea {
 .footer__links {
   display: flex;
   flex-wrap: wrap;
-  gap: 1.25rem;
+  gap: 0.4rem 1rem;
+}
+
+.footer__links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0.25rem 0.35rem;
 }
 
 .footer__links a:hover {
@@ -1353,13 +1376,33 @@ textarea {
   }
 }
 
+@media (max-width: 760px) {
+  .brand__divider,
+  .brand__city {
+    display: none;
+  }
+}
+
 @media (max-width: 640px) {
   body {
-    padding-bottom: 74px;
+    padding-bottom: calc(78px + env(safe-area-inset-bottom));
+  }
+
+  .topbar {
+    font-size: 0.75rem;
+    padding: 0.4rem 0;
+  }
+
+  .topbar__item {
+    line-height: 1.3;
   }
 
   .topbar__right {
     display: none;
+  }
+
+  .header__inner {
+    height: 64px;
   }
 
   .header__actions .btn {
@@ -1367,30 +1410,154 @@ textarea {
   }
 
   .brand__logo {
-    height: 42px;
-  }
-
-  .brand__divider {
-    height: 18px;
+    height: 44px;
   }
 
   .hero {
-    padding: 2.25rem 0 2.75rem;
+    padding: 1.35rem 0 2.15rem;
+  }
+
+  .hero__grid {
+    gap: 1.75rem;
+  }
+
+  .hero__badge {
+    font-size: 0.76rem;
+    padding: 0.38rem 0.78rem;
+    margin-bottom: 0.9rem;
+    line-height: 1.35;
+  }
+
+  .hero__title {
+    font-size: clamp(1.68rem, 6.2vw, 2.1rem);
+    line-height: 1.13;
+    margin-bottom: 0.85rem;
+  }
+
+  .hero__subtitle {
+    font-size: 0.95rem;
+    margin-bottom: 1.25rem;
+  }
+
+  .hero__cta-group {
+    flex-direction: column;
+    gap: 0.7rem;
+    margin-bottom: 1.2rem;
+  }
+
+  .hero__cta-group .btn {
+    width: 100%;
+    padding: 0.88rem 1.1rem;
+    font-size: 0.96rem;
+  }
+
+  .hero__trust-list {
+    gap: 0.55rem 1rem;
+    font-size: 0.82rem;
+  }
+
+  .hero__floating-card {
+    position: static;
+    border-radius: 0;
+    border: none;
+    border-top: 1px solid var(--border-strong);
+    padding: 0.8rem 1rem;
+  }
+
+  .symptom-strip {
+    padding: 1.35rem 0;
+  }
+
+  .symptom-pills {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0.55rem;
+  }
+
+  .symptom-pill {
+    width: 100%;
+    min-height: 44px;
+    justify-content: flex-start;
+    padding: 0.65rem 0.95rem;
+    font-size: 0.86rem;
   }
 
   .section {
-    padding: 3.35rem 0;
+    padding: 2.85rem 0;
+  }
+
+  .section-header {
+    margin-bottom: 1.85rem;
   }
 
   .services-grid,
-  .reviews-grid,
-  .process-grid,
   .form-row {
     grid-template-columns: 1fr;
   }
 
+  .process-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.75rem;
+  }
+
+  .process-step {
+    padding: 1.05rem;
+  }
+
+  .process-step h3 {
+    font-size: 0.98rem;
+  }
+
+  .process-step p {
+    font-size: 0.82rem;
+  }
+
+  .reviews-grid {
+    grid-template-columns: none;
+    grid-auto-flow: column;
+    grid-auto-columns: 84%;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    padding-bottom: 0.5rem;
+  }
+
+  .review-card {
+    scroll-snap-align: start;
+  }
+
   .booking-card {
     padding: 1.35rem;
+  }
+
+  .form-group input,
+  .form-group select,
+  .form-group textarea {
+    font-size: 16px;
+    min-height: 46px;
+  }
+
+  #submitBookingBtn {
+    font-size: 0.93rem;
+    padding: 0.9rem 1rem;
+  }
+
+  .location-actions {
+    flex-direction: column;
+  }
+
+  .location-actions .btn {
+    width: 100%;
+  }
+
+  .location-map,
+  .location-map iframe {
+    min-height: 260px;
+    height: 260px;
+  }
+
+  .coverage-box {
+    padding: 1.15rem;
   }
 
   .whatsapp-fab {
@@ -1406,14 +1573,16 @@ textarea {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 0.65rem;
-    padding: 0.7rem 0.9rem;
-    background: rgba(11, 14, 20, 0.95);
+    padding: 0.65rem 0.85rem calc(0.65rem + env(safe-area-inset-bottom));
+    background: rgba(11, 14, 20, 0.96);
     backdrop-filter: blur(12px);
     border-top: 1px solid var(--border);
+    box-shadow: 0 -10px 30px rgba(0, 0, 0, 0.45);
   }
 
   .mobile-sticky-bar .btn {
-    padding: 0.8rem 0.75rem;
+    padding: 0.78rem 0.65rem;
+    min-height: 46px;
     font-size: 0.9rem;
   }
 }
