@@ -1,0 +1,798 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+  <title>AdriParts Recife | Centro Automotivo &amp; Mecânica Especializada em Recife - PE</title>
+  <meta name="description" content="Oficina mecânica e centro automotivo em Recife - PE. Injeção eletrônica, freios, suspensão, ar-condicionado e revisão preventiva com orçamento em vídeo no WhatsApp. Agende seu horário!" />
+  <meta name="keywords" content="oficina mecânica Recife, centro automotivo Recife, revisão preventiva Recife, injeção eletrônica Recife, freios e suspensão Recife, ar-condicionado automotivo Recife, AdriParts Recife" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#0B0E14" />
+
+  <!-- Open Graph / Social & Ads Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:title" content="AdriParts Recife | Centro Automotivo &amp; Mecânica Especializada" />
+  <meta property="og:description" content="Diagnóstico com scanner, orçamento em vídeo no WhatsApp e garantia por escrito. Agende o horário do seu carro em Recife." />
+  <meta property="og:image" content="assets/hero-oficina.jpg" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Schema.org LocalBusiness / AutoRepair para SEO Local & Google Ads -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "AutoRepair",
+      "name": "AdriParts Recife - Centro Automotivo",
+      "description": "Centro automotivo multimarcas em Recife - PE especializado em mecânica geral, injeção eletrônica, freios, suspensão, ar-condicionado e revisão preventiva.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Av. Recife, 1250 - Imbiribeira",
+        "addressLocality": "Recife",
+        "addressRegion": "PE",
+        "postalCode": "51150-000",
+        "addressCountry": "BR"
+      },
+      "telephone": "+55-81-99999-9999",
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Saturday",
+          "opens": "08:00",
+          "closes": "13:00"
+        }
+      ],
+      "priceRange": "$$"
+    }
+  </script>
+
+  <!--
+    TRACKING PARA TRÁFEGO PAGO (Opcional):
+    Cole aqui seu Google Tag Manager (GTM), Google Ads Global Site Tag (gtag.js)
+    ou Meta Pixel (fbq). Os eventos de clique no WhatsApp e envio de Lead já estão
+    integrados automaticamente no arquivo app.js!
+  -->
+</head>
+<body>
+  <!-- Top Utility Bar -->
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <div class="topbar__item">
+        <span class="pulse-dot" aria-hidden="true"></span>
+        <span><strong>Recife - PE</strong> • Atendimento com hora marcada (Seg a Sex 08h–18h | Sáb 08h–13h)</span>
+      </div>
+      <div class="topbar__item topbar__right">
+        <span>Orçamento em vídeo direto no seu WhatsApp</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Header -->
+  <header class="header" id="topo">
+    <div class="container header__inner">
+      <a href="#topo" class="brand" aria-label="AdriParts Recife - Início">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none">
+            <path d="M16 3L28 9.5V22.5L16 29L4 22.5V9.5L16 3Z" stroke="currentColor" stroke-width="2.2" />
+            <path d="M10.5 20.5L16 10.5L21.5 20.5" stroke="#F59E0B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M12.6 17.2H19.4" stroke="#F59E0B" stroke-width="2.4" stroke-linecap="round" />
+          </svg>
+        </span>
+        <span class="brand__text">
+          <span class="brand__name">Adri<span>Parts</span></span>
+          <span class="brand__city">RECIFE • CENTRO AUTOMOTIVO</span>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Navegação principal">
+        <a href="#servicos">Serviços</a>
+        <a href="#diferenciais">Diferenciais</a>
+        <a href="#avaliacoes">Avaliações</a>
+        <a href="#duvidas">Dúvidas</a>
+        <a href="#localizacao">Onde Estamos</a>
+      </nav>
+
+      <div class="header__actions">
+        <a href="#agendamento" class="btn btn--primary btn--sm">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+            <rect x="3" y="4" width="18" height="18" rx="2" />
+            <line x1="16" y1="2" x2="16" y2="6" />
+            <line x1="8" y1="2" x2="8" y2="6" />
+            <line x1="3" y1="10" x2="21" y2="10" />
+          </svg>
+          Agendar Horário
+        </a>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobileMenu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer Menu -->
+    <div class="mobile-menu" id="mobileMenu" hidden>
+      <a href="#servicos">Serviços Especializados</a>
+      <a href="#diferenciais">Transparência em Vídeo</a>
+      <a href="#avaliacoes">Avaliações de Clientes</a>
+      <a href="#duvidas">Perguntas Frequentes</a>
+      <a href="#localizacao">Endereço e Mapa</a>
+      <a href="#agendamento" class="btn btn--primary btn--full">Agendar Meu Horário</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero">
+      <div class="hero__bg-glow" aria-hidden="true"></div>
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <div class="hero__badge">
+            <span class="stars" aria-label="5 estrelas">★★★★★</span>
+            <span><strong>4.9/5 no Google</strong> • Mecânica Multimarcas em Recife</span>
+          </div>
+
+          <h1 class="hero__title">
+            Seu carro deu sinal de alerta ou precisa de revisão?
+            <span>Resolva hoje em Recife com transparência total.</span>
+          </h1>
+
+          <p class="hero__subtitle">
+            Na <strong>AdriParts Recife</strong> você não fica no escuro: fazemos diagnóstico computadorizado com scanner, enviamos um <strong>vídeo real da peça no WhatsApp</strong> e só iniciamos qualquer serviço após a sua aprovação.
+          </p>
+
+          <div class="hero__cta-group">
+            <a href="#agendamento" class="btn btn--primary btn--lg" data-track="hero_schedule_click">
+              Agendar Meu Horário Agora
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+            <a href="#" class="btn btn--whatsapp btn--lg js-whatsapp-direct" data-track="hero_whatsapp_click">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.47 0 .11 5.36.11 11.95c0 2.11.55 4.17 1.6 5.98L0 24l6.24-1.64a11.9 11.9 0 0 0 5.82 1.49h.01c6.59 0 11.95-5.36 11.95-11.95 0-3.19-1.24-6.19-3.5-8.42Zm-8.46 18.35h-.01a9.9 9.9 0 0 1-5.05-1.38l-.36-.22-3.7.97.99-3.61-.24-.37a9.92 9.92 0 0 1-1.52-5.27c0-5.47 4.45-9.92 9.93-9.92 2.65 0 5.14 1.03 7.01 2.91a9.85 9.85 0 0 1 2.91 7.01c0 5.47-4.46 9.92-9.96 9.88Zm5.44-7.43c-.3-.15-1.76-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35Z" />
+              </svg>
+              Orçamento no WhatsApp
+            </a>
+          </div>
+
+          <ul class="hero__trust-list">
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+              Box reservado na hora marcada
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+              Peças originais com garantia
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+              Nacionais, SUVs e importados
+            </li>
+          </ul>
+        </div>
+
+        <div class="hero__media">
+          <div class="hero__image-wrap">
+            <img src="assets/hero-oficina.jpg" alt="Mecânico da AdriParts Recife realizando diagnóstico computadorizado em veículo no elevador" width="800" height="520" loading="eager" />
+            <div class="hero__floating-card">
+              <div class="floating-card__icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                  <path d="m9 12 2 2 4-4" />
+                </svg>
+              </div>
+              <div>
+                <strong>Vagas abertas esta semana</strong>
+                <span>Pré-agendamento online em 40 segundos</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE SYMPTOM BAR (High-Intent Paid Traffic Selector) -->
+    <section class="symptom-strip" aria-labelledby="symptomHeading">
+      <div class="container">
+        <div class="symptom-strip__head">
+          <h2 id="symptomHeading">O que o seu carro está apresentando hoje?</h2>
+          <p>Clique no sintoma abaixo para já preencher seu pré-agendamento:</p>
+        </div>
+        <div class="symptom-pills" role="list">
+          <button type="button" class="symptom-pill" data-service="Injeção Eletrônica / Luz no Painel">
+            <span class="pill-dot"></span> Luz da injeção acesa ou carro falhando
+          </button>
+          <button type="button" class="symptom-pill" data-service="Freios e Segurança">
+            <span class="pill-dot"></span> Barulho ao frear ou pedal baixo
+          </button>
+          <button type="button" class="symptom-pill" data-service="Suspensão e Direção">
+            <span class="pill-dot"></span> Batida seca na suspensão / direção
+          </button>
+          <button type="button" class="symptom-pill" data-service="Ar-Condicionado Automotivo">
+            <span class="pill-dot"></span> Ar-condicionado não está gelando
+          </button>
+          <button type="button" class="symptom-pill" data-service="Revisão Preventiva e Troca de Óleo">
+            <span class="pill-dot"></span> Revisão periódica ou troca de óleo
+          </button>
+          <button type="button" class="symptom-pill" data-service="Auto Elétrica e Bateria">
+            <span class="pill-dot"></span> Carro pesado para ligar / bateria
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section class="section" id="servicos">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Especialidades AdriParts Recife</span>
+          <h2>Soluções completas em um só lugar — do diagnóstico rápido à revisão completa</h2>
+          <p>Equipamentos modernos e mecânicos treinados para resolver o problema na raiz, sem troca de peças desnecessária.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="6" width="20" height="12" rx="2" />
+                <path d="M6 12h2l2-3 2 6 2-3h4" />
+              </svg>
+            </div>
+            <h3>Injeção Eletrônica &amp; Scanner</h3>
+            <p>Leitura eletrônica avançada para identificar falhas de motor, alto consumo de combustível, perda de força e luz acesa no painel.</p>
+            <ul class="service-card__tags">
+              <li>Scanner multimarcas</li>
+              <li>Limpeza de bicos e TBI</li>
+            </ul>
+            <button type="button" class="service-card__cta js-select-service" data-service="Injeção Eletrônica / Luz no Painel">
+              Agendar diagnóstico →
+            </button>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="9" />
+                <circle cx="12" cy="12" r="3" />
+                <path d="M12 3v3M12 18v3M3 12h3M18 12h3" />
+              </svg>
+            </div>
+            <h3>Freios ABS &amp; Segurança</h3>
+            <p>Inspeção completa de pastilhas, discos, lonas, cilindros e troca de fluido de freio com teste de segurança para dirigir tranquilo em Recife.</p>
+            <ul class="service-card__tags">
+              <li>Pastilhas e discos</li>
+              <li>Sistema ABS</li>
+            </ul>
+            <button type="button" class="service-card__cta js-select-service" data-service="Freios e Segurança">
+              Orçar freios agora →
+            </button>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M4 7h16M4 17h16M8 7v10M16 7v10" />
+                <path d="M12 4v16" stroke-dasharray="2 2" />
+              </svg>
+            </div>
+            <h3>Suspensão, Amortecedores &amp; Direção</h3>
+            <p>Elimine barulhos em lombadas e buracos. Trocamos amortecedores, bandejas, pivôs, terminais e caixa de direção com precisão.</p>
+            <ul class="service-card__tags">
+              <li>Eliminação de ruídos</li>
+              <li>Estabilidade</li>
+            </ul>
+            <button type="button" class="service-card__cta js-select-service" data-service="Suspensão e Direção">
+              Agendar revisão →
+            </button>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z" />
+              </svg>
+            </div>
+            <h3>Troca de Óleo &amp; Revisão Preventiva</h3>
+            <p>Óleos sintéticos homologados e filtros originais com checklist completo de 30+ itens para evitar quebras caras e preservar seu motor.</p>
+            <ul class="service-card__tags">
+              <li>Checklist 30+ itens</li>
+              <li>Correia dentada</li>
+            </ul>
+            <button type="button" class="service-card__cta js-select-service" data-service="Revisão Preventiva e Troca de Óleo">
+              Agendar revisão →
+            </button>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 2v20M2 12h20M4.93 4.93l14.14 14.14M19.07 4.93L4.93 19.07" />
+              </svg>
+            </div>
+            <h3>Ar-Condicionado Automotivo</h3>
+            <p>No calor de Recife não dá para rodar sem ar. Fazemos carga de gás com teste de vazamento, higienização contra mau cheiro e reparo de compressor.</p>
+            <ul class="service-card__tags">
+              <li>Higienização</li>
+              <li>Gás &amp; Compressor</li>
+            </ul>
+            <button type="button" class="service-card__cta js-select-service" data-service="Ar-Condicionado Automotivo">
+              Orçar ar-condicionado →
+            </button>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+              </svg>
+            </div>
+            <h3>Auto Elétrica &amp; Baterias</h3>
+            <p>Diagnóstico de alternador, motor de partida, fuga de corrente, sensores e substituição de baterias com teste de carga computadorizado.</p>
+            <ul class="service-card__tags">
+              <li>Alternador e partida</li>
+              <li>Teste de bateria</li>
+            </ul>
+            <button type="button" class="service-card__cta js-select-service" data-service="Auto Elétrica e Bateria">
+              Solicitar atendimento →
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRUST & TRANSPARENCY SECTION -->
+    <section class="section section--alt" id="diferenciais">
+      <div class="container trust-split">
+        <div class="trust-split__media">
+          <div class="media-stack">
+            <img src="assets/diagnostico-freios.jpg" alt="Inspeção técnica detalhada de freios e suspensão na AdriParts Recife" class="media-stack__main" width="640" height="480" loading="lazy" />
+            <div class="media-stack__badge">
+              <strong>100% Transparente</strong>
+              <span>Você vê o problema por vídeo antes de aprovar</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="trust-split__content">
+          <span class="eyebrow">Por que motoristas de Recife escolhem a AdriParts</span>
+          <h2>Chega de oficina onde você deixa o carro sem saber o que realmente foi feito.</h2>
+          <p class="lead">Criamos um padrão de atendimento transparente para que você tenha tranquilidade, economia e segurança ao deixar seu veículo conosco.</p>
+
+          <div class="pillars">
+            <div class="pillar">
+              <div class="pillar__num">01</div>
+              <div>
+                <h3>Orçamento em vídeo direto no seu WhatsApp</h3>
+                <p>Nosso técnico filma o componente com desgaste no seu próprio carro e explica exatamente o que precisa ser trocado e o que ainda roda.</p>
+              </div>
+            </div>
+            <div class="pillar">
+              <div class="pillar__num">02</div>
+              <div>
+                <h3>Nada é feito sem sua autorização</h3>
+                <p>Você recebe o valor fechado das peças e mão de obra antes. Zero surpresa desagradável na hora de retirar o veículo.</p>
+              </div>
+            </div>
+            <div class="pillar">
+              <div class="pillar__num">03</div>
+              <div>
+                <h3>Peças de procedência com garantia</h3>
+                <p>Trabalhamos com autopeças originais e marcas de primeira linha, garantindo durabilidade real e garantia por escrito.</p>
+              </div>
+            </div>
+            <div class="pillar">
+              <div class="pillar__num">04</div>
+              <div>
+                <h3>Box reservado para você não perder o dia</h3>
+                <p>Quem agenda pelo site tem atendimento prioritário na recepção e previsão real de entrega.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4-STEP PROCESS -->
+    <section class="section process-section">
+      <div class="container">
+        <div class="section-header section-header--center">
+          <span class="eyebrow">Simples, rápido e sem enrolação</span>
+          <h2>Do agendamento à entrega da chave em 4 passos</h2>
+        </div>
+
+        <div class="process-grid">
+          <div class="process-step">
+            <span class="process-step__tag">Passo 1</span>
+            <h3>Reserve seu horário</h3>
+            <p>Preencha o formulário abaixo em 40 segundos e garanta sua vaga direto pelo WhatsApp.</p>
+          </div>
+          <div class="process-step">
+            <span class="process-step__tag">Passo 2</span>
+            <h3>Diagnóstico técnico</h3>
+            <p>Na chegada, nossa equipe avalia seu carro com scanner e inspeção física no elevador.</p>
+          </div>
+          <div class="process-step">
+            <span class="process-step__tag">Passo 3</span>
+            <h3>Vídeo + Aprovação</h3>
+            <p>Enviamos fotos/vídeos e o orçamento transparente. Você só autoriza o que aprovar.</p>
+          </div>
+          <div class="process-step">
+            <span class="process-step__tag">Passo 4</span>
+            <h3>Entrega garantida</h3>
+            <p>Carro testado, entregue no prazo combinado e com garantia registrada no serviço.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONVERSION ENGINE: SMART BOOKING / WHATSAPP SCHEDULER -->
+    <section class="section booking-section" id="agendamento">
+      <div class="container booking-grid">
+        <div class="booking-info">
+          <span class="eyebrow">Agendamento Prioritário</span>
+          <h2>Garanta sua vaga na AdriParts Recife sem pegar fila.</h2>
+          <p>Preencha os dados do seu veículo ao lado. Em segundos, seu pré-agendamento já vai organizado para o nosso consultor técnico no WhatsApp confirmar o horário exato.</p>
+
+          <div class="booking-perks">
+            <div class="perk">
+              <span class="perk__icon" aria-hidden="true">✓</span>
+              <div>
+                <strong>Atendimento rápido na recepção</strong>
+                <span>Seu box já fica separado esperando você chegar.</span>
+              </div>
+            </div>
+            <div class="perk">
+              <span class="perk__icon" aria-hidden="true">✓</span>
+              <div>
+                <strong>Pré-consulta sem compromisso</strong>
+                <span>Tire dúvidas sobre prazo e peças antes mesmo de sair de casa.</span>
+              </div>
+            </div>
+            <div class="perk">
+              <span class="perk__icon" aria-hidden="true">✓</span>
+              <div>
+                <strong>Facilidade no pagamento</strong>
+                <span>Parcelamento no cartão, Pix e condições especiais em revisões.</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="booking-gallery-card">
+            <img src="assets/estrutura-oficina.jpg" alt="Estrutura interna limpa e organizada da oficina AdriParts Recife" width="600" height="340" loading="lazy" />
+            <div class="booking-gallery-card__caption">
+              Estrutura limpa, organizada e equipada para atender seu carro com segurança.
+            </div>
+          </div>
+        </div>
+
+        <div class="booking-card">
+          <div class="booking-card__header">
+            <span class="status-pill"><span class="pulse-dot"></span> Consultor online agora</span>
+            <h3>Agendar Horário / Orçamento</h3>
+            <p>Leva menos de 1 minuto. Seus dados vão direto para nosso WhatsApp.</p>
+          </div>
+
+          <form id="bookingForm" class="booking-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="clientName">Seu nome *</label>
+                <input type="text" id="clientName" name="clientName" placeholder="Ex: Carlos Eduardo" required autocomplete="name" />
+                <span class="field-error" id="errName"></span>
+              </div>
+              <div class="form-group">
+                <label for="clientPhone">Seu WhatsApp *</label>
+                <input type="tel" id="clientPhone" name="clientPhone" placeholder="(81) 99999-9999" required autocomplete="tel" maxlength="15" />
+                <span class="field-error" id="errPhone"></span>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="vehicleModel">Carro (Marca / Modelo / Ano) *</label>
+                <input type="text" id="vehicleModel" name="vehicleModel" placeholder="Ex: Onix 2021 / Compass 2022" required />
+                <span class="field-error" id="errVehicle"></span>
+              </div>
+              <div class="form-group">
+                <label for="serviceType">Serviço ou sintoma *</label>
+                <select id="serviceType" name="serviceType" required>
+                  <option value="">Selecione uma opção...</option>
+                  <option value="Revisão Preventiva e Troca de Óleo">Revisão Preventiva e Troca de Óleo</option>
+                  <option value="Injeção Eletrônica / Luz no Painel">Injeção Eletrônica / Luz no Painel</option>
+                  <option value="Freios e Segurança">Freios e Segurança</option>
+                  <option value="Suspensão e Direção">Suspensão e Direção</option>
+                  <option value="Ar-Condicionado Automotivo">Ar-Condicionado Automotivo</option>
+                  <option value="Auto Elétrica e Bateria">Auto Elétrica e Bateria</option>
+                  <option value="Outro problema / Avaliação geral">Outro problema / Avaliação geral</option>
+                </select>
+                <span class="field-error" id="errService"></span>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="preferredDay">Quando deseja trazer o carro? *</label>
+                <select id="preferredDay" name="preferredDay" required>
+                  <option value="Hoje (se houver vaga)">Hoje (se houver vaga)</option>
+                  <option value="Amanhã">Amanhã</option>
+                  <option value="Ainda esta semana">Ainda esta semana</option>
+                  <option value="Próxima semana">Próxima semana</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="preferredPeriod">Melhor turno *</label>
+                <select id="preferredPeriod" name="preferredPeriod" required>
+                  <option value="Manhã (08h às 12h)">Manhã (08h às 12h)</option>
+                  <option value="Tarde (13h30 às 18h)">Tarde (13h30 às 18h)</option>
+                  <option value="Sábado (08h às 13h)">Sábado (08h às 13h)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="clientNotes">Detalhes extras (opcional)</label>
+              <textarea id="clientNotes" name="clientNotes" rows="2" placeholder="Ex: Está fazendo barulho ao passar em lombada / quilometragem atual..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn--whatsapp btn--lg btn--full" id="submitBookingBtn">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.47 0 .11 5.36.11 11.95c0 2.11.55 4.17 1.6 5.98L0 24l6.24-1.64a11.9 11.9 0 0 0 5.82 1.49h.01c6.59 0 11.95-5.36 11.95-11.95 0-3.19-1.24-6.19-3.5-8.42Zm-8.46 18.35h-.01a9.9 9.9 0 0 1-5.05-1.38l-.36-.22-3.7.97.99-3.61-.24-.37a9.92 9.92 0 0 1-1.52-5.27c0-5.47 4.45-9.92 9.93-9.92 2.65 0 5.14 1.03 7.01 2.91a9.85 9.85 0 0 1 2.91 7.01c0 5.47-4.46 9.92-9.96 9.88Zm5.44-7.43c-.3-.15-1.76-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35Z" />
+              </svg>
+              Confirmar Pré-Agendamento no WhatsApp
+            </button>
+
+            <p class="form-disclaimer">
+              Ao clicar, sua solicitação vai preenchida para o WhatsApp da AdriParts Recife para confirmação imediata.
+            </p>
+          </form>
+
+          <!-- Confirmation State after Form Submit -->
+          <div id="bookingSuccess" class="booking-success" hidden>
+            <div class="booking-success__icon" aria-hidden="true">✓</div>
+            <h3>Pré-agendamento pronto!</h3>
+            <p>Se o WhatsApp não abriu automaticamente, clique no botão abaixo para enviar sua solicitação agora mesmo:</p>
+            <div class="booking-summary" id="bookingSummary"></div>
+            <a href="#" target="_blank" rel="noopener noreferrer" id="whatsappFallbackLink" class="btn btn--whatsapp btn--lg btn--full">
+              Abrir WhatsApp Agora
+            </a>
+            <button type="button" id="resetBookingBtn" class="btn btn--ghost btn--sm">
+              Alterar dados do agendamento
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOCIAL PROOF & REVIEWS -->
+    <section class="section section--alt" id="avaliacoes">
+      <div class="container">
+        <div class="reviews-header">
+          <div>
+            <span class="eyebrow">Confiança comprovada</span>
+            <h2>Quem traz o carro uma vez, recomenda para a família inteira</h2>
+          </div>
+          <div class="google-score-box">
+            <div class="google-score-box__num">4.9</div>
+            <div>
+              <div class="stars">★★★★★</div>
+              <small>Avaliação média de clientes em Recife</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card">
+            <div class="review-card__top">
+              <div class="avatar" aria-hidden="true">RM</div>
+              <div>
+                <strong>Rafael Mendonça</strong>
+                <span>HB20 • Boa Viagem, Recife</span>
+              </div>
+            </div>
+            <div class="stars" aria-label="5 estrelas">★★★★★</div>
+            <p>“Achei pelo Google quando acendeu a luz da injeção. Me mandaram vídeo no WhatsApp mostrando o sensor e o orçamento fechado antes de mexer. Atendimento nota 10 e preço justo.”</p>
+          </article>
+
+          <article class="review-card">
+            <div class="review-card__top">
+              <div class="avatar" aria-hidden="true">FS</div>
+              <div>
+                <strong>Fernanda Santana</strong>
+                <span>Jeep Renegade • Casa Forte, Recife</span>
+              </div>
+            </div>
+            <div class="stars" aria-label="5 estrelas">★★★★★</div>
+            <p>“Agendei pelo site para revisar freio e suspensão antes de viajar. Oficina super limpa, cumpriram o horário certinho e explicaram tudo sem enrolação.”</p>
+          </article>
+
+          <article class="review-card">
+            <div class="review-card__top">
+              <div class="avatar" aria-hidden="true">LA</div>
+              <div>
+                <strong>Lucas Albuquerque</strong>
+                <span>Corolla • Imbiribeira, Recife</span>
+              </div>
+            </div>
+            <div class="stars" aria-label="5 estrelas">★★★★★</div>
+            <p>“Meu ar-condicionado tinha parado de gelar no trânsito de Recife. Resolveram no mesmo dia com higienização e troca da válvula. Recomendo de olhos fechados.”</p>
+          </article>
+        </div>
+
+        <!-- Supported Brands Strip -->
+        <div class="brands-strip">
+          <span>Atendemos as principais montadoras:</span>
+          <div class="brands-list">
+            <span>Chevrolet</span>
+            <span>Volkswagen</span>
+            <span>Fiat</span>
+            <span>Hyundai</span>
+            <span>Toyota</span>
+            <span>Jeep</span>
+            <span>Honda</span>
+            <span>Renault</span>
+            <span>Nissan</span>
+            <span>Ford</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ SECTION -->
+    <section class="section" id="duvidas">
+      <div class="container faq-container">
+        <div class="section-header section-header--center">
+          <span class="eyebrow">Tire suas dúvidas</span>
+          <h2>Perguntas frequentes antes de agendar</h2>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span>Como funciona o agendamento pelo site? Preciso pagar algo antes?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>Não precisa pagar nada antecipado. Ao preencher o formulário, você envia os dados do veículo para o nosso WhatsApp e reservamos o horário no box para você não perder tempo em fila.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span>Vocês realmente enviam vídeo do carro antes de fazer o serviço?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>Sim! Após o diagnóstico no elevador ou scanner, gravamos um vídeo rápido mostrando o estado real das peças e enviamos junto com o orçamento detalhado. Só executamos após o seu OK.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span>Vocês trabalham com peças originais e dão garantia?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>Sim. Utilizamos apenas peças originais ou de primeira linha homologadas pelas montadoras, com nota e garantia por escrito tanto nas peças quanto na mão de obra.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span>Atendem carros automáticos, SUVs e utilitários?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>Sim. Nossa oficina é multimarcas e conta com scanners atualizados e elevadores preparados para carros populares, sedans, SUVs, picapes e utilitários.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span>Quais formas de pagamento vocês aceitam?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>Aceitamos Pix, cartão de débito e parcelamento no cartão de crédito para facilitar revisões preventivas e reparos maiores.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LOCATION & FINAL CTA -->
+    <section class="section section--alt location-section" id="localizacao">
+      <div class="container location-grid">
+        <div class="location-info">
+          <span class="eyebrow">Venha conhecer a oficina</span>
+          <h2>Fácil acesso em Recife - PE</h2>
+          <p>Traga seu veículo com conforto e segurança. Confira nosso endereço e horários de funcionamento:</p>
+
+          <div class="info-cards">
+            <div class="info-card">
+              <strong>Endereço</strong>
+              <span id="displayAddress">Av. Recife, 1250 - Imbiribeira, Recife - PE</span>
+            </div>
+            <div class="info-card">
+              <strong>Horário de Atendimento</strong>
+              <span>Segunda a Sexta: 08:00 às 18:00<br />Sábado: 08:00 às 13:00</span>
+            </div>
+            <div class="info-card">
+              <strong>WhatsApp / Telefone</strong>
+              <span id="displayPhone">(81) 99999-9999</span>
+            </div>
+          </div>
+
+          <div class="location-actions">
+            <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn--primary" id="mapsRouteBtn">
+              Traçar Rota no Google Maps
+            </a>
+            <a href="#agendamento" class="btn btn--outline">
+              Reservar Horário
+            </a>
+          </div>
+        </div>
+
+        <div class="location-map">
+          <iframe
+            id="googleMapIframe"
+            title="Mapa de localização AdriParts Recife"
+            src="https://www.google.com/maps?q=Recife,+PE&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen>
+          </iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div>
+        <strong class="footer__brand">AdriParts Recife</strong>
+        <p>Centro Automotivo &amp; Mecânica Especializada Multimarcas em Recife - PE.</p>
+      </div>
+      <div class="footer__links">
+        <a href="#servicos">Serviços</a>
+        <a href="#diferenciais">Diferenciais</a>
+        <a href="#agendamento">Agendar Horário</a>
+        <a href="#localizacao">Localização</a>
+      </div>
+      <div class="footer__copy">
+        © <span id="currentYear"></span> AdriParts Recife. Todos os direitos reservados.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button (Desktop + Tablet) -->
+  <a href="#" class="whatsapp-fab js-whatsapp-direct" aria-label="Falar no WhatsApp com a AdriParts Recife" data-track="fab_whatsapp_click">
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.47 0 .11 5.36.11 11.95c0 2.11.55 4.17 1.6 5.98L0 24l6.24-1.64a11.9 11.9 0 0 0 5.82 1.49h.01c6.59 0 11.95-5.36 11.95-11.95 0-3.19-1.24-6.19-3.5-8.42Zm-8.46 18.35h-.01a9.9 9.9 0 0 1-5.05-1.38l-.36-.22-3.7.97.99-3.61-.24-.37a9.92 9.92 0 0 1-1.52-5.27c0-5.47 4.45-9.92 9.93-9.92 2.65 0 5.14 1.03 7.01 2.91a9.85 9.85 0 0 1 2.91 7.01c0 5.47-4.46 9.92-9.96 9.88Zm5.44-7.43c-.3-.15-1.76-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35Z" />
+    </svg>
+    <span>WhatsApp</span>
+  </a>
+
+  <!-- Sticky Mobile Conversion Bar -->
+  <div class="mobile-sticky-bar" aria-label="Ações rápidas">
+    <a href="#agendamento" class="btn btn--primary">Agendar Horário</a>
+    <a href="#" class="btn btn--whatsapp js-whatsapp-direct" data-track="sticky_whatsapp_click">WhatsApp</a>
+  </div>
+
+  <!-- Toast Feedback -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
