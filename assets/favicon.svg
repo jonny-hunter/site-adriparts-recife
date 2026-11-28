@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="64" y1="32" x2="448" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#171F2E" />
+      <stop offset="100%" stop-color="#080B10" />
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="140" y1="120" x2="372" y2="390" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFE44D" />
+      <stop offset="50%" stop-color="#FACC15" />
+      <stop offset="100%" stop-color="#D97706" />
+    </linearGradient>
+    <linearGradient id="ringGrad" x1="40" y1="100" x2="472" y2="412" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFE44D" />
+      <stop offset="55%" stop-color="#F59E0B" />
+      <stop offset="100%" stop-color="#B45309" />
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded dark carbon badge -->
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="url(#bgGrad)" />
+  <rect x="22" y="22" width="468" height="468" rx="106" stroke="url(#goldGrad)" stroke-opacity="0.42" stroke-width="6" />
+
+  <!-- Outer golden oval ring (AdriParts DNA) with generous inner clearance -->
+  <ellipse cx="256" cy="256" rx="198" ry="144" transform="rotate(-10 256 256)" stroke="url(#ringGrad)" stroke-width="26" />
+  <ellipse cx="256" cy="256" rx="172" ry="118" transform="rotate(-10 256 256)" fill="#0B0E14" />
+
+  <!-- Crisp geometric 'A' monogram cleanly framed inside the oval -->
+  <path fill-rule="evenodd" clip-rule="evenodd" d="M256 154L174 344H224L238 306H274L288 344H338L256 154ZM244 268L256 220L268 268H244Z" fill="url(#goldGrad)" />
+  <!-- Bright speed accent crossbar -->
+  <path d="M222 288H290L282 308H214L222 288Z" fill="#FFFBEB" fill-opacity="0.94" />
+</svg>
