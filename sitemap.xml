@@ -3,25 +3,29 @@
   xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://jonny-hunter.github.io/site-adriparts-recife/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <loc>https://adriparts.com.br/</loc>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://jonny-hunter.github.io/site-adriparts-recife/assets/hero-oficina.jpg</image:loc>
+      <image:loc>https://adriparts.com.br/assets/hero-oficina.jpg</image:loc>
       <image:title>AdriParts Oficina Mecânica em Santa Cruz do Capibaribe - Diagnóstico com Scanner</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://jonny-hunter.github.io/site-adriparts-recife/assets/diagnostico-freios.jpg</image:loc>
+      <image:loc>https://adriparts.com.br/assets/diagnostico-freios.jpg</image:loc>
       <image:title>Inspeção de Freios e Suspensão na AdriParts Santa Cruz do Capibaribe</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://jonny-hunter.github.io/site-adriparts-recife/assets/estrutura-oficina.jpg</image:loc>
+      <image:loc>https://adriparts.com.br/assets/estrutura-oficina.jpg</image:loc>
       <image:title>Estrutura do Centro Automotivo AdriParts em Nova Santa Cruz, PE</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://jonny-hunter.github.io/site-adriparts-recife/assets/logo-adriparts.png</image:loc>
+      <image:loc>https://adriparts.com.br/assets/logo-adriparts.png</image:loc>
       <image:title>Logo Oficial AdriParts Manutenção Automotiva Nacionais e Importados</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://adriparts.com.br/assets/icon-512.png</image:loc>
+      <image:title>Ícone Oficial AdriParts</image:title>
     </image:image>
   </url>
 </urlset>

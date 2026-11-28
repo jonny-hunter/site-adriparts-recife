@@ -1,8 +1,9 @@
 # AdriParts — Manutenção Automotiva e Serviços (Nacionais e Importados)
 
-> Oficina mecânica e centro automotivo em Santa Cruz do Capibaribe, Pernambuco (PE). Especializada em veículos nacionais e importados, com diagnóstico computadorizado por scanner e envio de orçamento em vídeo pelo WhatsApp antes da execução do serviço.
+> Oficina mecânica e centro automotivo em Santa Cruz do Capibaribe, Pernambuco (PE). Especializada em veículos nacionais e importados, SUVs e utilitários, com diagnóstico computadorizado por scanner e envio de orçamento em vídeo pelo WhatsApp antes da execução do serviço.
 
 ## Dados Oficiais (NAP)
+- **Site Oficial:** https://adriparts.com.br/
 - **Nome:** AdriParts (Manutenção Automotiva e Serviços — Nacionais e Importados)
 - **Endereço:** R. Ver. Rodolfo Francelino Aragão - Nova Santa Cruz, Santa Cruz do Capibaribe - PE, CEP 55190-000, Brasil
 - **Coordenadas aproximadas:** -7.9429, -36.20938
@@ -19,6 +20,14 @@
 4. **Troca de Óleo e Revisão Preventiva:** troca de óleo lubrificante e filtros com checklist de mais de 30 itens e troca de correia dentada.
 5. **Ar-Condicionado Automotivo:** carga de gás refrigerante, teste de vazamento, higienização e manutenção de compressor.
 6. **Auto Elétrica e Baterias:** diagnóstico de alternador, motor de partida, fuga de corrente, sensores e teste/troca de bateria.
+
+## Guia Rápido de Problemas Comuns Atendidos na AdriParts
+- **Luz da injeção acesa ou carro falhando/engasgando:** pode envolver velas, bobinas de ignição, bicos injetores, sonda lambda, sensores ou combustível adulterado. A AdriParts realiza leitura computadorizada com scanner multimarcas para apontar a falha exata sem troca desnecessária de peças.
+- **Barulho seco na suspensão ou volante puxando:** comum ao rodar em lombadas, calçamento ou rodovias como a PE-160; geralmente ligado a buchas de bandeja, pivôs, bieletas, terminais de direção ou amortecedores.
+- **Freio assobiando, vibrando ou pedal baixo:** sinal de pastilha no limite, disco empenado ou fluido de freio contaminado. A oficina realiza inspeção completa e envia vídeo real do desgaste pelo WhatsApp.
+- **Ar-condicionado parou de gelar ou tem mau cheiro:** pode ser falta de gás por microvazamento, compressor, válvula ou filtro de cabine saturado. A AdriParts faz teste de vazamento, carga de gás e higienização.
+- **Carro pesado para dar partida ou bateria descarregando:** diagnóstico elétrico para diferenciar bateria fraca de defeito no alternador, motor de partida ou fuga de corrente.
+- **Revisão antes de viajar ou atendimento no fim de semana perto do Moda Center:** aberta inclusive aos sábados e domingos das 07:00 às 13:00 em Nova Santa Cruz, próxima à PE-160 e ao Moda Center.
 
 ## Diferenciais da AdriParts
 - **Orçamento em vídeo no WhatsApp:** o técnico filma o componente com desgaste diretamente no veículo do cliente e envia para aprovação antes de realizar a troca.

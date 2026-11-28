@@ -1,29 +1,45 @@
-# Guia Prático de SEO, Google e IAs — AdriParts (Santa Cruz do Capibaribe - PE)
+# Checklist Final de Ativação: adriparts.com.br (Google, IAs e Tráfego Pago)
 
-O código do site já está equipado com **SEO Técnico, SEO Local e GEO (otimização para IAs como ChatGPT Search, Perplexity e Google AI Overviews)**:
-- `index.html` com metatags locais, Open Graph, Twitter Cards, geolocalização (`BR-PE`) e **Schema.org `@graph`** (`AutoRepair`, `OfferCatalog`, `FAQPage`, `WebSite`).
-- `robots.txt` liberado para Googlebot, Bingbot e rastreadores de IA (`OAI-SearchBot`, `PerplexityBot`, `Google-Extended`, `ClaudeBot`).
-- `sitemap.xml` com indexação das imagens e `llms.txt` com fatos estruturados da oficina para buscadores de IA.
+O código do site, o `CNAME`, `robots.txt`, `sitemap.xml`, `llms.txt`, o `Schema.org` (`@graph`) e o Guia de Diagnósticos para buscas no Google e IAs já estão 100% configurados para **`https://adriparts.com.br/`**.
 
-Para esse sistema técnico transformar-se em **visibilidade real no topo do Google e nas recomendações das IAs**, execute estes 5 passos externos:
+Para concluir a ativação no ar e começar a aparecer no Google, ChatGPT Search, Gemini e Perplexity, siga estes passos rápidos na sua conta:
 
-## 1. Publicar o site e (idealmente) usar domínio próprio
-- Enquanto estiver no GitHub Pages (`https://jonny-hunter.github.io/site-adriparts-recife/`), o site já indexa.
-- **Recomendação forte:** registrar `adriparts.com.br` (ou similar, ~R$ 40/ano no Registro.br) e apontar para o GitHub Pages ou Vercel. Domínio `.com.br` próprio passa muito mais autoridade para o Google e para anúncios.
-- Sempre que mudar a URL oficial, atualize o `canonical`, `og:url`, `JSON-LD` (`index.html`), `robots.txt` e `sitemap.xml`.
+---
 
-## 2. Cadastrar no Google Search Console e no Bing Webmaster Tools
-- **Google Search Console:** cadastre a URL do site e envie o `sitemap.xml` para acelerar a indexação no Google.
-- **Bing Webmaster Tools:** cadastre a mesma URL e envie o `sitemap.xml`. **Por quê?** O **ChatGPT Search** e o **Microsoft Copilot** usam fortemente o índice do Bing para encontrar empresas locais.
+## Passo 1 — Apontar o DNS de `adriparts.com.br` no Registro.br para o GitHub Pages
+No painel DNS do **Registro.br** (ou onde gerencia o DNS de `adriparts.com.br`), crie os seguintes registros:
 
-## 3. Conectar o site ao Perfil da Empresa no Google (Google Meu Negócio)
-- No painel do Google da **Adriparts**, preencha o campo **Website** com o link do site publicado.
-- Garanta que Nome, Endereço (`R. Ver. Rodolfo Francelino Aragão - Nova Santa Cruz, Santa Cruz do Capibaribe - PE, 55190-000`), Telefone (`(81) 98651-2621`) e Horários sejam **100% idênticos** aos do site (consistência NAP).
-- Adicione categorias secundárias relevantes no perfil do Google (ex.: *Oficina mecânica*, *Serviço de eletricista de automóveis*, *Serviço de reparação de ar-condicionado automotivo*, *Serviço de troca de óleo*).
+### Registros tipo `A` (para `adriparts.com.br` raiz):
+- `185.199.108.153`
+- `185.199.109.153`
+- `185.199.110.153`
+- `185.199.111.153`
 
-## 4. Estratégia de Avaliações (o fator nº 1 para Google Maps e IAs)
-- Hoje a ficha aparece com **2 avaliações (4,5 estrelas)**. A meta nos próximos 60 dias é chegar a **30–50 avaliações**.
-- Quando o cliente retirar o carro satisfeito, mande no WhatsApp o link direto de avaliação pedindo para ele mencionar **qual serviço fez** e **a cidade** (ex.: *"Fiz revisão e freios do meu carro na AdriParts em Santa Cruz do Capibaribe"*). As palavras-chave dentro das avaliações ajudam você a aparecer tanto no Google quanto nas respostas de IA.
+### Registro tipo `CNAME` (para `www.adriparts.com.br`):
+- **Nome / Host:** `www`
+- **Valor / Destino:** `jonny-hunter.github.io`
 
-## 5. Citações Locais (para as IAs confiarem na sua marca)
-- Mantenha Instagram, Facebook e diretórios locais (ListaPA, Guias da cidade) com o **mesmo endereço, telefone e link do site**. Quanto mais fontes consistentes citarem a **AdriParts em Santa Cruz do Capibaribe**, mais o Google e as IAs recomendam a oficina.
+*(Após salvar o DNS no Registro.br — leva de 15 minutos a algumas horas para propagar — entre no GitHub em **Settings → Pages**, confira o domínio `adriparts.com.br` e marque **Enforce HTTPS**.)*
+
+---
+
+## Passo 2 — Cadastrar no Google Search Console e no Bing Webmaster Tools
+1. **Google Search Console** (`search.google.com/search-console`):
+   - Adicione a propriedade `https://adriparts.com.br/`
+   - Em **Sitemaps**, envie: `https://adriparts.com.br/sitemap.xml`
+2. **Bing Webmaster Tools** (`bing.com/webmasters`) + **Bing Places** (`bingplaces.com`):
+   - Cadastre `https://adriparts.com.br/` e envie `https://adriparts.com.br/sitemap.xml`
+   - *(O ChatGPT Search e o Microsoft Copilot usam diretamente os dados do Bing.)*
+
+---
+
+## Passo 3 — Atualizar o Perfil da Empresa no Google (Google Meu Negócio)
+- No campo **Website**, coloque: `https://adriparts.com.br/`
+- Confira se Nome (`Adriparts`), Endereço (`R. Ver. Rodolfo Francelino Aragão - Nova Santa Cruz, Santa Cruz do Capibaribe - PE, 55190-000`), Telefone (`(81) 98651-2621`) e Horários (`Seg–Sex 07:00–18:00 | Sáb–Dom 07:00–13:00`) estão idênticos aos do site.
+- Peça aos clientes satisfeitos para avaliarem citando **o serviço** e **Santa Cruz do Capibaribe** (meta: sair de 2 para 30+ avaliações).
+
+---
+
+## Passo 4 — Citações locais (Instagram, Apple Maps e Guias)
+- Coloque `https://adriparts.com.br/` na bio do Instagram e Facebook junto com o endereço de Nova Santa Cruz.
+- Cadastre no **Apple Business Connect** (`businessconnect.apple.com`) para fortalecer recomendações na Siri/Apple.

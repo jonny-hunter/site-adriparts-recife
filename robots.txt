@@ -30,5 +30,4 @@ Allow: /
 User-agent: Applebot-Extended
 Allow: /
 
-# Atualize a URL abaixo caso utilize dominio proprio (ex: https://adriparts.com.br/sitemap.xml)
-Sitemap: https://jonny-hunter.github.io/site-adriparts-recife/sitemap.xml
+Sitemap: https://adriparts.com.br/sitemap.xml

@@ -1091,6 +1091,49 @@ section[id] {
   color: var(--text-muted);
 }
 
+/* Symptom Diagnostics Guide (SEO & AI Search Answers) */
+.diagnostics-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.15rem;
+}
+
+.diagnostic-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 1.4rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+}
+
+.diagnostic-card__badge {
+  align-self: flex-start;
+  font-size: 0.73rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--accent);
+  background: var(--accent-soft);
+  padding: 0.25rem 0.65rem;
+  border-radius: 999px;
+}
+
+.diagnostic-card h3 {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  line-height: 1.28;
+  margin: 0;
+}
+
+.diagnostic-card p {
+  margin: 0;
+  font-size: 0.91rem;
+  color: var(--text-muted);
+  flex: 1;
+}
+
 /* FAQ */
 .faq-container {
   max-width: 820px;
@@ -1491,6 +1534,7 @@ section[id] {
   }
 
   .services-grid,
+  .diagnostics-grid,
   .form-row {
     grid-template-columns: 1fr;
   }
